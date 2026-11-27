@@ -274,7 +274,7 @@ status 2..4   => set room bit
 อ้างอิงจาก:
 
 - [AMP_V2D.C](/home/kaina/work/project/CCS/AMP_V2D/AMP_V2D.C:2186)
-- [dsp_v21/Main.c](/home/kaina/work/project/CCS/dsp_v21/Main.c:426)
+- [dsp_v21/Main.c](../../CCS/dsp_v21/dsp2.x/Main.c:426)
 - [DSPV2D.X/Main.c](/home/kaina/work/project/CCS/DSP_V2D/DSPV2D.X/Main.c:392)
 
 ### 4.1 Frame Shape
@@ -327,7 +327,7 @@ PortCmd = mode & 0x0f
 
 อ้างอิงจาก:
 
-- [dsp_v21/Main.c](/home/kaina/work/project/CCS/dsp_v21/Main.c:429)
+- [dsp_v21/Main.c](../../CCS/dsp_v21/dsp2.x/Main.c:429)
 - [DSP_V2D_1.X/main.c](/home/kaina/work/project/CCS/DSP_V2D/DSP_V2D_1.X/main.c:274)
 
 ### 4.5 How Blink Is Implemented
@@ -350,7 +350,7 @@ mapping โดยสรุป:
 
 อ้างอิงจาก:
 
-- [dsp_v21/Main.c](/home/kaina/work/project/CCS/dsp_v21/Main.c:443)
+- [dsp_v21/Main.c](../../CCS/dsp_v21/dsp2.x/Main.c:443)
 - [DSPV2D.X/Main.c](/home/kaina/work/project/CCS/DSP_V2D/DSPV2D.X/Main.c:406)
 
 ### 4.6 Important AMP_V2D Behavior
