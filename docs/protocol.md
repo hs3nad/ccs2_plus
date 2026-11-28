@@ -79,7 +79,7 @@ Pi1 -> MQTT -> ESP32 Gateway -> RS-485 -> PIC
 
 ### 0.4 Legacy Master Capabilities From Manual
 
-อ้างอิงจาก [คู่มือ ccs2.pdf](/home/kaina/work/project/ccs2_plus/คู่มือ%20ccs2.pdf)
+อ้างอิงจาก [คู่มือ ccs2.pdf](คู่มือ%20ccs2.pdf)
 
 คู่มือ master เดิมยืนยันความสามารถหลักของระบบดังนี้:
 

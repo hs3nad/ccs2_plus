@@ -1,6 +1,6 @@
 # CCS2 Legacy Master Manual Summary
 
-สรุปจาก [คู่มือ ccs2.pdf](/home/kaina/work/project/ccs2_plus/คู่มือ%20ccs2.pdf) แบบหน้า-by-หน้า เพื่อจับข้อมูลที่ `pdftotext` อ่านไม่ครบ
+สรุปจาก [คู่มือ ccs2.pdf](คู่มือ%20ccs2.pdf) แบบหน้า-by-หน้า เพื่อจับข้อมูลที่ `pdftotext` อ่านไม่ครบ
 
 ---
 
